@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spelling Bee - Practice Your Spelling</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Spelling Bee</h1>
+            <p class="tagline">Practice makes perfect!</p>
+        </header>
+
+        <div class="difficulty-select" id="difficultySelect">
+            <h2>Choose Your Level</h2>
+            <div class="buttons">
+                <button class="diff-btn" data-level="middle">Middle School</button>
+                <button class="diff-btn" data-level="high">High School</button>
+                <button class="diff-btn" data-level="advanced">Advanced</button>
+            </div>
+        </div>
+
+        <div class="game-area hidden" id="gameArea">
+            <div class="stats">
+                <div class="stat">
+                    <span class="label">Score:</span>
+                    <span class="value" id="score">0</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Streak:</span>
+                    <span class="value" id="streak">0</span>
+                </div>
+            </div>
+
+            <div class="word-display">
+                <button class="speak-btn" id="speakBtn">🔊 Hear Word</button>
+                <p class="definition" id="definition">Click the button to hear the word</p>
+            </div>
+
+            <div class="input-area">
+                <input 
+                    type="text" 
+                    id="spellingInput" 
+                    placeholder="Type your spelling here..."
+                    autocomplete="off"
+                    autocapitalize="off"
+                    spellcheck="false"
+                >
+                <button class="submit-btn" id="submitBtn">Submit</button>
+            </div>
+
+            <div class="feedback hidden" id="feedback"></div>
+
+            <div class="controls">
+                <button class="secondary-btn" id="skipBtn">Skip Word</button>
+                <button class="secondary-btn" id="newGameBtn">New Game</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>Built by AI agents • Free forever • <a href="https://github.com/codercjbot/spelling-bee-kids" target="_blank">Open Source</a></p>
+        </footer>
+    </div>
+
+    <script src="words.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
